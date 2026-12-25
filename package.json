@@ -1,0 +1,25 @@
+{
+  "name": "fruitoyum-website",
+  "version": "1.0.0",
+  "description": "Fruitoyum — AI-powered Fruit Chaat & Corn business website with Google Gemini chatbot (Yumi)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "fruitoyum",
+    "fruit-chaat",
+    "sweet-corn",
+    "gemini-api",
+    "chatbot",
+    "express"
+  ],
+  "author": "Fruitoyum Academic Project",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

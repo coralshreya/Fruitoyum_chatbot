@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Fruitoyum — Fresh Fruit. Tasty Corn. Happy Bites! Explore colourful fruit chaat, flavourful sweet corn, special combos, and chat with Yumi, our AI assistant."
+  />
+  <title>Fruitoyum — Fresh Fruit. Tasty Corn. Happy Bites!</title>
+
+  <!-- Google Fonts: Playful display font (Fredoka) + clean readable body font (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       HEADER & NAVIGATION BAR
+       Fixed sticky top bar balancing both Fruit & Corn brand identity.
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Brand Logo (custom inline SVG combining a juicy fruit slice + golden corn vibe) -->
+      <a href="#home" class="brand-logo" aria-label="Fruitoyum Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <circle cx="20" cy="20" r="19" fill="#26935C" />
+            <!-- Watermelon arc -->
+            <path d="M8 22C8 29.18 13.37 34 20 34C26.63 34 32 29.18 32 22H8Z" fill="#E84A5F" />
+            <path d="M9.5 22C9.5 28 14.2 32.5 20 32.5C25.8 32.5 30.5 28 30.5 22H9.5Z" fill="#E84A5F" />
+            <circle cx="15" cy="26" r="1.3" fill="#2A1E17" />
+            <circle cx="20" cy="28" r="1.3" fill="#2A1E17" />
+            <circle cx="25" cy="26" r="1.3" fill="#2A1E17" />
+            <!-- Golden corn crown rising above -->
+            <path d="M15 21C15 13 17 8 20 8C23 8 25 13 25 21H15Z" fill="#FFD44D" />
+            <path d="M15 21C15 17 12.5 14 10 13.5C11.5 17.5 13 20 15 21Z" fill="#52C488" />
+            <path d="M25 21C25 17 27.5 14 30 13.5C28.5 17.5 27 20 25 21Z" fill="#52C488" />
+            <circle cx="18.2" cy="13.5" r="1.1" fill="#FF8A43" />
+            <circle cx="21.8" cy="13.5" r="1.1" fill="#FF8A43" />
+            <circle cx="18" cy="17.5" r="1.1" fill="#FF8A43" />
+            <circle cx="22" cy="17.5" r="1.1" fill="#FF8A43" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Fruit<span class="accent-o">o</span><span class="accent-yum">yum</span></span>
+          <span class="brand-sub">Fresh Fruit &amp; Tasty Corn</span>
+        </span>
+      </a>
+
+      <!-- Mobile Hamburger Menu Toggle -->
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Primary Navigation Links -->
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#fruit-chaat" class="nav-link">Fruit Chaat</a>
+        <a href="#corn-corner" class="nav-link">Corn Corner</a>
+        <a href="#combos" class="nav-link">Combos</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button type="button" class="btn btn-sm btn-chat-nav" id="openChatNavBtn">
+          Ask Yumi
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         1. HOME / HERO SECTION
+         Showcases BOTH Fruit Chaat and Sweet Corn equally.
+         ==================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-blob blob-green" aria-hidden="true"></div>
+      <div class="hero-blob blob-yellow" aria-hidden="true"></div>
+      <div class="hero-blob blob-red" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left Copy Column -->
+        <div class="hero-copy reveal">
+          <div class="hero-pill">
+            <span class="pill-dot green"></span>
+            Fresh Fruit. Tasty Corn. Happy Bites!
+            <span class="pill-dot yellow"></span>
+          </div>
+
+          <h1 class="hero-title">
+            Not Just Fruits.<br />
+            Not Just Corn.<br />
+            <span class="highlight-orange">It's a Whole Lot of</span>
+            <span class="highlight-red">Yum!</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Discover colourful fruit chaat, flavour-packed corn and exciting snack
+            combinations, freshly prepared to make every bite special.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#fruit-chaat" class="btn btn-primary">Explore Fruit Chaat</a>
+            <a href="#corn-corner" class="btn btn-sunny">Visit Corn Corner</a>
+            <a href="#combos" class="btn btn-outline">See Combos</a>
+          </div>
+
+          <!-- Balanced Key Highlights -->
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <strong class="stat-green">10</strong>
+              <span>Fruit Chaat Bowls</span>
+            </div>
+            <div class="stat-chip">
+              <strong class="stat-yellow">6</strong>
+              <span>Tasty Corn Cups</span>
+            </div>
+            <div class="stat-chip">
+              <strong class="stat-red">4</strong>
+              <span>Value Combos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Column -->
+        <div class="hero-visual reveal">
+          <div class="hero-card-frame">
+            <img
+              src="images/hero-showcase.jpg"
+              alt="Fresh colourful Fruitoyum fruit chaat bowl served side by side with a steaming golden masala sweet corn cup"
+              class="hero-img"
+            />
+            <!-- Equal Fruit & Corn Floating Badges -->
+            <div class="float-badge badge-fruit">
+              <span class="badge-emoji" aria-hidden="true">🍓</span>
+              <div>
+                <strong>Fruit Chaat</strong>
+                <small>From ₹50</small>
+              </div>
+            </div>
+            <div class="float-badge badge-corn">
+              <span class="badge-emoji" aria-hidden="true">🌽</span>
+              <div>
+                <strong>Corn Corner</strong>
+                <small>From ₹40</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playful Brand Marquee Strip -->
+      <div class="flavor-ribbon" aria-hidden="true">
+        <div class="ribbon-track">
+          <span>🍉 Watermelon Splash</span>
+          <span>🌽 Classic Masala Corn</span>
+          <span>🥭 Mango Magic</span>
+          <span>🧀 Cheesy Corn Pop</span>
+          <span>🥝 Green Garden Chaat</span>
+          <span>🔥 Peri Peri Corn</span>
+          <span>👑 Royal Duo Combo</span>
+          <span>🍉 Watermelon Splash</span>
+          <span>🌽 Classic Masala Corn</span>
+          <span>🥭 Mango Magic</span>
+          <span>🧀 Cheesy Corn Pop</span>
+          <span>🥝 Green Garden Chaat</span>
+          <span>🔥 Peri Peri Corn</span>
+          <span>👑 Royal Duo Combo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. FRUIT CHAAT COLLECTION (10 VARIETIES)
+         Cards are dynamically rendered by public/script.js so menu data
+         stays clean, structured, and easy to maintain.
+         ==================================================================== -->
+    <section class="section section-fruits" id="fruit-chaat">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker kicker-green">Juicy &amp; Vibrant</span>
+          <h2 class="section-title">Fruit Chaat Collection</h2>
+          <p class="section-desc">
+            Ten colourful, freshly prepared fruit bowls tossed with zesty lime, mint, honey,
+            cinnamon, or tangy chaat masala. <em>Some fruit combinations depend on seasonal availability.</em>
+          </p>
+
+          <!-- Category Filter Pills -->
+          <div class="filter-bar" role="tablist" aria-label="Filter fruit chaat">
+            <button type="button" class="filter-btn active" data-filter="all">All 10</button>
+            <button type="button" class="filter-btn" data-filter="classic">Classic &amp; Sweet</button>
+            <button type="button" class="filter-btn" data-filter="tropical">Tropical</button>
+            <button type="button" class="filter-btn" data-filter="refreshing">Cool &amp; Citrus</button>
+            <button type="button" class="filter-btn" data-filter="royal">Signature</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="fruitChaatGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. CORN CORNER (6 VARIETIES)
+         Dedicated sunny yellow section celebrating corn equally with fruit!
+         ==================================================================== -->
+    <section class="section section-corn" id="corn-corner">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker kicker-yellow">Hot, Steamy &amp; Bold</span>
+          <h2 class="section-title">Corn Corner</h2>
+          <p class="section-desc">
+            Plump golden sweet corn tossed hot to order — from buttery comfort to smoky tandoori,
+            gooey cheese, and fiery peri peri magic.
+          </p>
+        </div>
+
+        <div class="menu-grid menu-grid-corn" id="cornCornerGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. SPECIAL COMBOS (4 DUOS)
+         The best of BOTH worlds: one Fruit Chaat + one Corn cup with savings!
+         ==================================================================== -->
+    <section class="section section-combos" id="combos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker kicker-red">Best of Both Worlds</span>
+          <h2 class="section-title">Special Combos</h2>
+          <p class="section-desc">
+            Why pick between juicy fruit chaat and hot sweet corn when you can enjoy both
+            together and save on every bite?
+          </p>
+        </div>
+
+        <div class="combo-grid" id="combosGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. ABOUT US SECTION
+         ==================================================================== -->
+    <section class="section section-about" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="section-kicker kicker-orange">Our Story</span>
+          <h2 class="section-title">Two Classics. One Happy Bowl &amp; Cup.</h2>
+          <p>
+            <strong>Fruitoyum</strong> is a colourful and youthful snack destination built around
+            a simple belief: street food should feel fresh, joyful, and bursting with flavour.
+            We celebrate <strong>fresh fruit chaat</strong> and <strong>flavourful sweet corn</strong>
+            equally — whether you crave something cool and citrusy or warm, buttery, and spicy.
+          </p>
+          <p>
+            Every bowl and cup is thoughtfully crafted for students, families, and snack lovers
+            looking for affordable, exciting bites right here in Katihar, Bihar.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🥝</span>
+              <h3>Fresh Fruit Energy</h3>
+              <p>10 vibrant fruit chaat recipes with seasonal fruits, herbs, and zesty finishes.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🌽</span>
+              <h3>Bold Corn Craft</h3>
+              <p>6 hot sweet corn favourites spanning masala, butter, cheese, tandoori, and peri peri.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🤝</span>
+              <h3>Exciting Combos</h3>
+              <p>4 hand-picked fruit + corn pairings designed for flavour contrast and extra savings.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🤖</span>
+              <h3>Meet Yumi AI</h3>
+              <p>Instant bilingual help in English &amp; Hindi powered by Google Gemini AI.</p>
+            </div>
+          </div>
+
+          <p class="seasonal-disclaimer">
+            <strong>Seasonal Note:</strong> Some fruit combinations depend on seasonal availability.
+            Fruitoyum is a fictional sample business created for an academic project demonstrating
+            LLM API integration.
+          </p>
+        </div>
+
+        <div class="about-side reveal">
+          <div class="brand-card-stack">
+            <div class="info-tile tile-green">
+              <h3>Fresh Fruit</h3>
+              <p>Tangy, juicy, tropical, citrusy, and royal bowls starting at ₹50.</p>
+            </div>
+            <div class="info-tile tile-yellow">
+              <h3>Tasty Corn</h3>
+              <p>Warm masala, buttery, cheesy, tandoori, and peri peri cups starting at ₹40.</p>
+            </div>
+            <div class="info-tile tile-red">
+              <h3>Happy Bites!</h3>
+              <p>Walk-in and takeaway snacks served daily from 10 AM – 9 PM.</p>
+            </div>
+            <div class="info-tile tile-cream">
+              <h3>Need a Recommendation?</h3>
+              <p>Not sure what to try? Ask <strong>Yumi</strong> in English or Hindi anytime!</p>
+              <button type="button" class="btn btn-primary btn-sm" id="aboutAskYumiBtn">
+                Chat with Yumi
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. CONTACT SECTION
+         Strictly uses provided verified details only (NO fake phone/delivery).
+         ==================================================================== -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker kicker-green">Visit Fruitoyum</span>
+          <h2 class="section-title">Find Us &amp; Grab a Happy Bite</h2>
+          <p class="section-desc">
+            Drop by for freshly prepared fruit chaat, hot sweet corn, and special combos.
+            This is a fictional sample business created for an academic project.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <article class="contact-card">
+            <div class="contact-icon icon-red" aria-hidden="true">📍</div>
+            <h3>Location</h3>
+            <p class="contact-main">Katihar, Bihar</p>
+            <p class="contact-sub">Fictional sample business location for academic demonstration.</p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon icon-yellow" aria-hidden="true">🕙</div>
+            <h3>Business Hours</h3>
+            <p class="contact-main">10 AM – 9 PM</p>
+            <p class="contact-sub">Serving fresh bowls and hot corn cups through the day.</p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon icon-green" aria-hidden="true">🛍️</div>
+            <h3>Services</h3>
+            <p class="contact-main">Walk-in &amp; Takeaway</p>
+            <p class="contact-sub">Visit us in person to pick up your favourite snack combo.</p>
+          </article>
+
+          <article class="contact-card contact-card-ai">
+            <div class="contact-icon icon-orange" aria-hidden="true">💬</div>
+            <h3>Questions About the Menu?</h3>
+            <p class="contact-main">Ask Yumi AI</p>
+            <p class="contact-sub">Get quick answers on prices, ingredients, combos &amp; timings in English or Hindi.</p>
+            <button type="button" class="btn btn-sunny btn-sm" id="contactAskYumiBtn">
+              Start Chat
+            </button>
+          </article>
+        </div>
+
+        <div class="notice-strip reveal">
+          <strong>Good to know:</strong> Please note that some fruit combinations depend on seasonal availability.
+          We do not list a phone number, email, or delivery policy for this sample storefront.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name footer-logo">Fruit<span class="accent-o">o</span><span class="accent-yum-light">yum</span></span>
+        <p>Fresh Fruit. Tasty Corn. Happy Bites!</p>
+        <small>Katihar, Bihar (fictional sample business) • 10 AM – 9 PM • Walk-in &amp; Takeaway</small>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#fruit-chaat">Fruit Chaat</a>
+        <a href="#corn-corner">Corn Corner</a>
+        <a href="#combos">Combos</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Fruitoyum • Academic Project Demonstrating Google Gemini LLM API Integration</p>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       7. FLOATING AI CHATBOT WIDGET — "Yumi – Your Fruitoyum Assistant"
+       ====================================================================== -->
+  <div class="chat-widget" id="chatWidget">
+    <!-- Floating Launch Button -->
+    <button
+      type="button"
+      class="chat-launcher"
+      id="chatLauncher"
+      aria-label="Open chat with Yumi – Your Fruitoyum Assistant"
+      aria-expanded="false"
+      aria-controls="chatPanel"
+    >
+      <span class="launcher-badge" aria-hidden="true">AI</span>
+      <span class="launcher-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </span>
+      <span class="launcher-label">Ask Yumi</span>
+    </button>
+
+    <!-- Chat Window Panel -->
+    <section
+      class="chat-panel"
+      id="chatPanel"
+      role="dialog"
+      aria-label="Yumi – Your Fruitoyum Assistant"
+      aria-hidden="true"
+    >
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-avatar" aria-hidden="true">
+          <span>Y</span>
+          <span class="online-dot"></span>
+        </div>
+        <div class="chat-header-info">
+          <h3>Yumi</h3>
+          <p>Your Fruitoyum Assistant • EN / हिंदी</p>
+        </div>
+        <div class="chat-header-actions">
+          <button
+            type="button"
+            class="chat-icon-btn"
+            id="chatResetBtn"
+            title="Change name / Reset chat"
+            aria-label="Reset chat or change name"
+          >
+            ↻
+          </button>
+          <button
+            type="button"
+            class="chat-icon-btn"
+            id="chatCloseBtn"
+            title="Close chat"
+            aria-label="Close chat"
+          >
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- Optional Name Entry Overlay (so Yumi can greet customers by their name!) -->
+      <div class="chat-name-gate" id="chatNameGate">
+        <div class="gate-emoji" aria-hidden="true">🍓🌽</div>
+        <h4>Hey there! I'm Yumi!</h4>
+        <p>What should I call you so I can greet you properly?</p>
+        <form id="nameGateForm" class="name-gate-form" novalidate>
+          <input
+            type="text"
+            id="customerNameInput"
+            placeholder="Enter your name (e.g., Priya)"
+            maxlength="40"
+            autocomplete="given-name"
+          />
+          <button type="submit" class="btn btn-primary btn-sm">Start Chatting</button>
+        </form>
+        <button type="button" class="gate-skip-btn" id="skipNameBtn">Continue as Guest</button>
+      </div>
+
+      <!-- Scrollable Conversation Area -->
+      <div class="chat-messages" id="chatMessages" aria-live="polite">
+        <!-- Message bubbles injected by script.js -->
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="chat-suggestions" id="chatSuggestions" aria-label="Suggested questions">
+        <button type="button" class="chip" data-prompt="Show me the Fruit Chaat menu with prices">Fruit Chaat</button>
+        <button type="button" class="chip" data-prompt="What corn varieties do you have?">Corn Corner</button>
+        <button type="button" class="chip" data-prompt="Suggest the best special combo">Best Combo</button>
+        <button type="button" class="chip" data-prompt="Where are you located and what are your hours?">Hours &amp; Location</button>
+        <button type="button" class="chip" data-prompt="हिंदी में अपने स्पेशल कॉम्बो बताएं">हिंदी में पूछें</button>
+      </div>
+
+      <!-- Message Composer Form -->
+      <form class="chat-form" id="chatForm" novalidate>
+        <div class="chat-input-wrap">
+          <input
+            type="text"
+            id="chatInput"
+            placeholder="Ask in English or Hindi..."
+            maxlength="500"
+            autocomplete="off"
+            aria-label="Type your message to Yumi"
+          />
+          <span class="char-counter" id="charCounter" aria-hidden="true">0/500</span>
+        </div>
+        <button type="submit" class="chat-send-btn" id="chatSendBtn" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <!-- Frontend JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

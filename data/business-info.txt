@@ -1,0 +1,128 @@
+# ==============================================================================
+# FRUITOYUM — OFFICIAL BUSINESS KNOWLEDGE BASE
+# ==============================================================================
+# This file is the single source of truth used by "Yumi – Your Fruitoyum Assistant".
+# Yumi MUST answer ONLY using the facts listed below.
+# Do NOT add fake phone numbers, emails, delivery policies, or live stock claims.
+# ==============================================================================
+
+[BRAND IDENTITY]
+Business Name: Fruitoyum
+Tagline: Fresh Fruit. Tasty Corn. Happy Bites!
+Business Category: Fruit Chaat, Corn and Fresh Snacks
+Brand Description: Fruitoyum is a colourful and youthful snack destination offering fresh fruit chaat, flavourful sweet corn, and exciting food combinations. The brand represents both fresh fruits and tasty corn equally.
+Note: Fruitoyum is a fictional sample business created for an academic project demonstrating LLM API integration.
+
+[BUSINESS LOCATION, HOURS & SERVICES]
+Location: Katihar, Bihar (fictional sample business)
+Business Hours: 10 AM – 9 PM
+Services Available: Walk-in and takeaway only
+Seasonal Note: Some fruit combinations depend on seasonal availability.
+Unavailable Information (DO NOT INVENT):
+- Telephone number / WhatsApp number / contact email address: NOT provided.
+- Home delivery / online ordering / delivery charges / delivery areas: NOT offered or NOT provided.
+- Exact street address / landmark / map coordinates: NOT provided (only Katihar, Bihar).
+- Live stock / real-time availability of specific fruits: NOT available (seasonal availability applies).
+- Payment methods (UPI, cards, cash): NOT specified.
+- Nutritional values / exact calorie counts / allergen certifications: NOT specified.
+- Custom add-ons, discounts, coupons, or party catering policies: NOT specified.
+
+[FRUIT CHAAT MENU — 10 VARIETIES]
+All fruit chaat bowls are freshly prepared. Some fruit combinations depend on seasonal availability.
+
+1. Classic Fruitoyum Chaat – ₹50
+   Ingredients: Apple, banana, papaya, grapes, pomegranate, lemon, and chaat masala.
+   Taste profile: Classic tangy, sweet, and refreshing everyday fruit chaat.
+
+2. Mango Magic Chaat – ₹70
+   Ingredients: Mango, pineapple, banana, pomegranate, and lime.
+   Taste profile: Rich, juicy, sweet tropical flavour with a bright lime twist. (Mango availability is seasonal.)
+
+3. Watermelon Splash – ₹50
+   Ingredients: Watermelon, muskmelon, cucumber, mint, and lemon.
+   Taste profile: Ultra-cool, light, hydrating, and minty fresh. (Melon availability is seasonal.)
+
+4. Tropical Twist – ₹80
+   Ingredients: Pineapple, kiwi, green apple, grapes, orange, and lime.
+   Taste profile: Zesty, crisp, sweet-and-tangy tropical fruit medley.
+
+5. Ruby Blast – ₹80
+   Ingredients: Pomegranate, strawberry, apple, grapes, and orange.
+   Taste profile: Bright, juicy red-and-citrus fruit mix packed with sweet-tart berry notes. (Strawberry availability is seasonal.)
+
+6. Banana Bonanza – ₹50
+   Ingredients: Banana, chikoo, apple, papaya, honey, and cinnamon.
+   Taste profile: Naturally creamy, comforting, mildly spiced, and warmly sweet.
+
+7. Citrus Punch – ₹60
+   Ingredients: Orange, sweet lime, pineapple, grapes, and mint.
+   Taste profile: Energetic, juicy citrus burst cooled with fresh mint leaves.
+
+8. Green Garden Chaat – ₹80
+   Ingredients: Green apple, pear, kiwi, green grapes, mint, and lime.
+   Taste profile: Crisp, tart, refreshing green fruit bowl with a cooling minty finish.
+
+9. Tropical Paradise – ₹70
+   Ingredients: Papaya, mango, pineapple, coconut, and pomegranate.
+   Taste profile: Creamy coconut meets juicy tropical fruits and jewel-like pomegranate. (Mango availability is seasonal.)
+
+10. Fruitoyum Royal Mix – ₹100
+    Ingredients: Apple, mango, kiwi, strawberry, pineapple, grapes, pomegranate, and chaat masala.
+    Taste profile: Our grandest, most indulgent bowl combining eight signature flavours with tangy chaat masala. (Some fruits depend on seasonal availability.)
+
+[CORN CORNER MENU — 6 VARIETIES]
+Served hot and flavourful to represent the corn side of Fruitoyum equally with fruit chaat.
+
+1. Classic Masala Corn – ₹40
+   Description: Steamed golden sweet corn tossed in classic tangy masala spices and a touch of zesty freshness.
+
+2. Butter Bliss Corn – ₹50
+   Description: Warm, tender sweet corn lovingly coated in rich, creamy melted butter for a comforting classic bite.
+
+3. Cheesy Corn Pop – ₹60
+   Description: Hot sweet corn loaded with gooey, creamy cheese flavour for a rich, savoury snack.
+
+4. Tandoori Twist Corn – ₹60
+   Description: Sweet corn tossed in smoky, aromatic tandoori-style spices for a bold desi punch.
+
+5. Peri Peri Corn – ₹50
+   Description: Fiery, tangy peri peri seasoned sweet corn for spice lovers craving a lively kick.
+
+6. Corn Chaat Blast – ₹60
+   Description: A street-style sweet corn chaat explosion bursting with bold chaat flavours and tangy zest.
+
+[SPECIAL COMBOS — 4 COMBINATIONS]
+Pair your favourite fruit chaat with a delicious corn cup and save!
+
+1. Fresh & Crunchy Combo – ₹85
+   Includes: Classic Fruitoyum Chaat (₹50) + Classic Masala Corn (₹40).
+   Savings: Save ₹5 compared to buying separately (₹90).
+
+2. Sweet & Cheesy Combo – ₹115
+   Includes: Mango Magic Chaat (₹70) + Cheesy Corn Pop (₹60).
+   Savings: Save ₹15 compared to buying separately (₹130).
+
+3. Cool & Spicy Combo – ₹90
+   Includes: Watermelon Splash (₹50) + Peri Peri Corn (₹50).
+   Savings: Save ₹10 compared to buying separately (₹100).
+
+4. Royal Duo – ₹140
+   Includes: Fruitoyum Royal Mix (₹100) + Butter Bliss Corn (₹50).
+   Savings: Save ₹10 compared to buying separately (₹150).
+
+[PRICE SUMMARY]
+- Cheapest item overall: Classic Masala Corn (₹40).
+- Cheapest fruit chaats: Classic Fruitoyum Chaat, Watermelon Splash, and Banana Bonanza (₹50 each).
+- Most premium fruit chaat: Fruitoyum Royal Mix (₹100).
+- Most premium combo: Royal Duo (₹140).
+- Fruit chaat price range: ₹50 – ₹100.
+- Corn corner price range: ₹40 – ₹60.
+- Special combos price range: ₹85 – ₹140.
+
+[SUGGESTION GUIDE FOR YUMI]
+- Looking for something refreshing/cooling: Watermelon Splash (₹50), Citrus Punch (₹60), Green Garden Chaat (₹80), or Cool & Spicy Combo (₹90).
+- Looking for something spicy/tangy: Peri Peri Corn (₹50), Tandoori Twist Corn (₹60), Corn Chaat Blast (₹60), or Cool & Spicy Combo (₹90).
+- Looking for something cheesy/rich/comforting: Cheesy Corn Pop (₹60), Butter Bliss Corn (₹50), Banana Bonanza (₹50), or Sweet & Cheesy Combo (₹115).
+- Looking for a budget snack under ₹60: Classic Masala Corn (₹40), Butter Bliss Corn (₹50), Peri Peri Corn (₹50), Classic Fruitoyum Chaat (₹50), Watermelon Splash (₹50), Banana Bonanza (₹50).
+- Looking for the best combo savings: Sweet & Cheesy Combo (₹115) saves ₹15!
+- Looking for the ultimate treat: Fruitoyum Royal Mix (₹100) or Royal Duo (₹140).

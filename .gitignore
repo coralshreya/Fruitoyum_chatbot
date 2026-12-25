@@ -1,0 +1,17 @@
+
+# Environment variables and secret keys
+.env*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Logs and runtime files
+npm-debug.log*
+*.log
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
